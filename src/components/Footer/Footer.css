@@ -1,0 +1,10 @@
+.footer {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--borda);
+  font-size: 0.875rem;
+}
+
+.footer p {
+  margin: 0;
+}

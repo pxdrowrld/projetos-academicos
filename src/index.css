@@ -1,0 +1,36 @@
+:root {
+  --texto: #4b5563;
+  --texto-forte: #111827;
+  --fundo: #f9fafb;
+  --fundo-card: #ffffff;
+  --borda: #e5e7eb;
+  --destaque: #2563eb;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.conteudo {
+  padding: 2rem 1.5rem 0;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
