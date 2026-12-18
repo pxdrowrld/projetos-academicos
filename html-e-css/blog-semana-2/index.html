@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Dev em Foco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Blog Dev em Foco</h1>
+        <nav>
+            <a href="#artigos">Artigos</a>
+            <a href="#inscricao">Inscrição</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main id="artigos">
+        <article>
+            <h2>Por que aprender HTML semântico?</h2>
+            <p>Tags semânticas como header, main, article e footer dão significado ao conteúdo, melhoram a acessibilidade para leitores de tela e ajudam os mecanismos de busca a entender a página.</p>
+            <img src="img/artigo1.jpg" alt="Ilustração em tons de azul sobre HTML semântico" width="400" height="225">
+        </article>
+
+        <article>
+            <h2>Formulários e o método GET</h2>
+            <p>Com o método GET, os dados do formulário são enviados na URL, no formato nome=valor. Isso facilita testar e entender como o navegador captura e envia as informações.</p>
+            <img src="img/artigo2.jpg" alt="Ilustração em tons de verde sobre formulários" width="400" height="225">
+        </article>
+    </main>
+
+    <aside id="inscricao">
+        <h2>Inscreva-se no blog</h2>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Dados pessoais</legend>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required minlength="3" pattern="[A-Za-zÀ-ÿ ]{3,}" title="Digite pelo menos 3 letras">
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" name="idade" required min="18" max="120">
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências</legend>
+
+                <label for="assunto">Assunto de interesse</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">Selecione um assunto</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+
+                <div class="termos">
+                    <input type="checkbox" id="termos" name="termos" value="aceito" required>
+                    <label for="termos">Aceito os termos</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Enviar inscrição</button>
+        </form>
+    </aside>
+
+    <footer id="contato">
+        <p>&copy; 2026 Blog Dev em Foco. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
