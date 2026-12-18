@@ -1,0 +1,15 @@
+.lista {
+  margin-top: 2.5rem;
+}
+
+.lista__titulo {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  color: var(--texto-forte);
+}
+
+.lista__itens {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.8;
+}
